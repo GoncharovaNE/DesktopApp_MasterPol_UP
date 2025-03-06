@@ -1,0 +1,36 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+			 xmlns:vm="using:Master_Pоl.ViewModels"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="Master_Pоl.PartnerProductView"
+			 x:DataType="vm:PartnerProductVM">
+	
+	<Grid RowDefinitions="Auto,*">
+		<StackPanel Grid.Row="0">
+			<StackPanel Orientation="Horizontal">
+				<Image Margin="10" Height="30" Source="/Assets/Мастер пол.png"></Image>
+				<TextBlock Margin="10" Text="{Binding HeadPage}"></TextBlock>
+			</StackPanel>
+				<Button Classes="MyBT" Margin="10" Content="Назад" Command="{Binding toBackPartnersView}"/>
+		</StackPanel>
+
+		<ScrollViewer Grid.Row="1">
+			<ListBox ItemsSource="{Binding ListPartnersProducts}" Background="Transparent">
+				<ListBox.ItemTemplate>
+					<DataTemplate>
+						<Border Classes="MyBR2">
+							<StackPanel Classes="History" Margin="10">
+								<TextBlock Foreground="#F4E8D3" Margin="5" Text="{Binding PartnerNavigation.Title, StringFormat='Партнёр: {0}'}"></TextBlock>
+								<TextBlock Foreground="#F4E8D3" Margin="5" Text="{Binding ProductNavigation.Title, StringFormat='Продукция: {0}'}"></TextBlock>								
+								<TextBlock Foreground="#F4E8D3" Margin="5" Text="{Binding NumberOfProducts, StringFormat='Количество продукции: {0} у.е.'}"></TextBlock>
+								<TextBlock Foreground="#F4E8D3" Margin="5" Text="{Binding DateOfSale, StringFormat='Дата продажи: {0:dddd, MMMM d, yyyy}'}"></TextBlock>
+							</StackPanel>
+						</Border>
+					</DataTemplate>
+				</ListBox.ItemTemplate>
+			</ListBox>
+		</ScrollViewer>
+	</Grid>
+</UserControl>

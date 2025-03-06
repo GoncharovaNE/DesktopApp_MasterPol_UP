@@ -1,0 +1,39 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+			 xmlns:vm="using:Master_Pоl.ViewModels"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="Master_Pоl.AddEditView"
+			 x:DataType="vm:AddEditVM">
+
+	<Grid RowDefinitions="Auto,*">
+		<StackPanel Grid.Row="0">
+			<StackPanel Orientation="Horizontal">
+				<Image Margin="10" Height="30" Source="/Assets/Мастер пол.png"></Image>
+				<TextBlock Margin="10" Text="{Binding HeadPage}"></TextBlock>
+			</StackPanel>
+			<StackPanel Orientation="Horizontal">
+				<Button Classes="MyBT" Margin="10" Content="Назад" Command="{Binding toBackPartnersView}"/>
+				<Button Classes="MyBT" Margin="10" Content="{Binding NameBT}" Command="{Binding Save}"/>
+			</StackPanel>			
+		</StackPanel>
+
+		<StackPanel Grid.Row="1" HorizontalAlignment="Center" Margin="10">
+			<ComboBox Classes="MyCB" PlaceholderText="Выберите тип партнёра:" ItemsSource="{Binding ListTypesPartner}" SelectedItem="{Binding NewPartner.TypePartnerNavigation}">
+				<ComboBox.ItemTemplate>
+					<DataTemplate>
+						<TextBlock Text="{Binding TypeName}"></TextBlock>
+					</DataTemplate>
+				</ComboBox.ItemTemplate>
+			</ComboBox>
+			<TextBox Watermark="Введите наименование" Classes="MyTBForm" Text="{Binding NewPartner.Title}"></TextBox>
+			<TextBox Watermark="Введите юридический адрес" Classes="MyTBForm" Height="70" Text="{Binding NewPartner.PartnerLegalAddress}" TextWrapping="WrapWithOverflow"></TextBox>
+			<TextBox Watermark="Введите ИНН" Classes="MyTBForm" Text="{Binding Inn}"></TextBox>
+			<TextBox Watermark="Введите ФИО директора" Classes="MyTBForm" Text="{Binding NewPartner.Director}"></TextBox>
+			<TextBox Watermark="Введите телефон" Classes="MyTBForm" Text="{Binding NewPartner.Phone}"></TextBox>
+			<TextBox Watermark="Введите email" Classes="MyTBForm" Text="{Binding NewPartner.Email}"></TextBox>
+			<ComboBox Classes="MyCB" PlaceholderText="Выберите рейтинг:" ItemsSource="{Binding Rating}" SelectedItem="{Binding SelectedRating, Mode=TwoWay}"></ComboBox>	
+		</StackPanel>
+	</Grid>
+</UserControl>

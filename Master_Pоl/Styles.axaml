@@ -1,0 +1,76 @@
+<Styles xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <Design.PreviewWith>
+    <Border Padding="20">
+      <!-- Add Controls for Previewer Here -->
+    </Border>
+  </Design.PreviewWith>
+
+  <!-- Add Styles Here -->
+	<Style Selector="TextBlock">
+		<Setter Property="FontFamily" Value="Segoe UI"></Setter>
+		<Setter Property="FontSize" Value="20"></Setter>
+		<Setter Property="FontWeight" Value="DemiBold"></Setter>
+	</Style>
+
+	<Style Selector="TextBox">
+		<Setter Property="FontFamily" Value="Segoe UI"></Setter>
+		<Setter Property="FontSize" Value="20"></Setter>
+		<Setter Property="FontWeight" Value="DemiBold"></Setter>
+	</Style>
+
+	<Style Selector="TextBox.MyTB">
+		<Setter Property="FontFamily" Value="Segoe UI"></Setter>
+		<Setter Property="FontSize" Value="20"></Setter>
+		<Setter Property="FontWeight" Value="DemiBold"></Setter>
+	</Style>
+	
+	<Style Selector="TextBox.MyTBForm">
+		<Setter Property="BorderBrush" Value="#67BA80"></Setter>
+		<Setter Property="FontFamily" Value="Segoe UI"></Setter>
+		<Setter Property="FontSize" Value="20"></Setter>
+		<Setter Property="FontWeight" Value="DemiBold"></Setter>
+		<Setter Property="Width" Value="400"></Setter>
+		<Setter Property="Margin" Value="10"></Setter>
+		<Setter Property="BorderThickness" Value="3"></Setter>
+	</Style>
+
+	<Style Selector="Button.MyBT">
+		<Setter Property="Background" Value="#67BA80"></Setter>
+		<Setter Property="Foreground" Value="#F4E8D3"></Setter>
+		<Setter Property="BorderBrush" Value="#67BA80"></Setter>
+		<Setter Property="FontFamily" Value="Segoe UI"></Setter>
+		<Setter Property="FontSize" Value="20"></Setter>
+		<Setter Property="FontWeight" Value="DemiBold"></Setter>
+	</Style>
+
+	<Style Selector="Button.MyBT:pointerover /template/ ContentPresenter">
+		<Setter Property="Background" Value="#F4E8D3"></Setter>
+		<Setter Property="Foreground" Value="#67BA80"></Setter>
+		<Setter Property="BorderBrush" Value="#F4E8D3"></Setter>
+	</Style>
+
+	<Style Selector="Border.MyBR">
+		<Setter Property="BorderBrush" Value="#67BA80"></Setter>
+		<Setter Property="BorderThickness" Value="3"></Setter>
+	</Style>
+
+	<Style Selector="StackPanel.History">
+		<Setter Property="Background" Value="#67BA80"></Setter>
+	</Style>
+	
+	<Style Selector="Border.MyBR2">	
+		<Setter Property="BorderBrush" Value="#67BA80"></Setter>
+		<Setter Property="BorderThickness" Value="3"></Setter>
+	</Style>
+
+	<Style Selector="ComboBox.MyCB">
+		<Setter Property="BorderBrush" Value="#67BA80"></Setter>
+		<Setter Property="FontFamily" Value="Segoe UI"></Setter>
+		<Setter Property="FontSize" Value="20"></Setter>
+		<Setter Property="FontWeight" Value="DemiBold"></Setter>
+		<Setter Property="Width" Value="400"></Setter>
+		<Setter Property="Margin" Value="10"></Setter>
+		<Setter Property="BorderThickness" Value="3"></Setter>
+	</Style>
+</Styles>

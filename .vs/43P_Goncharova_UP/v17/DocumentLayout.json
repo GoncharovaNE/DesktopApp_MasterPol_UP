@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\43P_Goncharova_UP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6C8CDF62-EFE2-4AAC-88B7-B9303787A298}|LibraryForCalculatingAmountOfMaterial\\LibraryForCalculatingAmountOfMaterial.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\43p_goncharova_up\\libraryforcalculatingamountofmaterial\\methodforcalculatingamountofmaterial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C8CDF62-EFE2-4AAC-88B7-B9303787A298}|LibraryForCalculatingAmountOfMaterial\\LibraryForCalculatingAmountOfMaterial.csproj|solutionrelative:libraryforcalculatingamountofmaterial\\methodforcalculatingamountofmaterial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1300D7-FA4A-452B-B591-B1A4C5F4051C}|Master_P\u043El\\Master_P\u043El.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\43p_goncharova_up\\master_p\u043El\\viewmodels\\addeditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1300D7-FA4A-452B-B591-B1A4C5F4051C}|Master_P\u043El\\Master_P\u043El.csproj|solutionrelative:master_p\u043El\\viewmodels\\addeditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1300D7-FA4A-452B-B591-B1A4C5F4051C}|Master_P\u043El\\Master_P\u043El.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\43p_goncharova_up\\master_p\u043El\\views\\addeditview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}",
+      "RelativeMoniker": "D:0:0:{1D1300D7-FA4A-452B-B591-B1A4C5F4051C}|Master_P\u043El\\Master_P\u043El.csproj|solutionrelative:master_p\u043El\\views\\addeditview.axaml||{6D5344A2-2FCD-49DE-A09D-6A14FD1B1224}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A623B7E3-37A4-4F7D-AE8D-A20D55AC504F}|TestsForLibraryForCalculatingAmountOfMaterial\\TestsForLibraryForCalculatingAmountOfMaterial.csproj|c:\\users\\\u043F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\43p_goncharova_up\\testsforlibraryforcalculatingamountofmaterial\\testssimplehard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A623B7E3-37A4-4F7D-AE8D-A20D55AC504F}|TestsForLibraryForCalculatingAmountOfMaterial\\TestsForLibraryForCalculatingAmountOfMaterial.csproj|solutionrelative:testsforlibraryforcalculatingamountofmaterial\\testssimplehard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MethodForCalculatingAmountOfMaterial.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\43P_Goncharova_UP\\LibraryForCalculatingAmountOfMaterial\\MethodForCalculatingAmountOfMaterial.cs",
+              "RelativeDocumentMoniker": "LibraryForCalculatingAmountOfMaterial\\MethodForCalculatingAmountOfMaterial.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\43P_Goncharova_UP\\LibraryForCalculatingAmountOfMaterial\\MethodForCalculatingAmountOfMaterial.cs",
+              "RelativeToolTip": "LibraryForCalculatingAmountOfMaterial\\MethodForCalculatingAmountOfMaterial.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAiwBEAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T16:30:41.563Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TestsSimpleHard.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\43P_Goncharova_UP\\TestsForLibraryForCalculatingAmountOfMaterial\\TestsSimpleHard.cs",
+              "RelativeDocumentMoniker": "TestsForLibraryForCalculatingAmountOfMaterial\\TestsSimpleHard.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\43P_Goncharova_UP\\TestsForLibraryForCalculatingAmountOfMaterial\\TestsSimpleHard.cs",
+              "RelativeToolTip": "TestsForLibraryForCalculatingAmountOfMaterial\\TestsSimpleHard.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAiwHYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T16:23:28.345Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddEditVM.cs",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\43P_Goncharova_UP\\Master_P\u043El\\ViewModels\\AddEditVM.cs",
+              "RelativeDocumentMoniker": "Master_P\u043El\\ViewModels\\AddEditVM.cs",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\43P_Goncharova_UP\\Master_P\u043El\\ViewModels\\AddEditVM.cs",
+              "RelativeToolTip": "Master_P\u043El\\ViewModels\\AddEditVM.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-05T13:26:40.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddEditView.axaml",
+              "DocumentMoniker": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\43P_Goncharova_UP\\Master_P\u043El\\Views\\AddEditView.axaml",
+              "RelativeDocumentMoniker": "Master_P\u043El\\Views\\AddEditView.axaml",
+              "ToolTip": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\43P_Goncharova_UP\\Master_P\u043El\\Views\\AddEditView.axaml",
+              "RelativeToolTip": "Master_P\u043El\\Views\\AddEditView.axaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-03-05T13:25:51.485Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 800,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
