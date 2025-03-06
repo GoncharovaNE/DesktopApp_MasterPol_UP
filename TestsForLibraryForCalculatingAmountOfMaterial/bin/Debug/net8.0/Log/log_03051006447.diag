@@ -1,0 +1,16 @@
+2025-03-05T10:35:06.4646546+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Version: 1.4.3+c252b64ad913ea9411fc5d17bfd5580d2d061497
+2025-03-05T10:35:06.5017225+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging mode: asynchronous
+2025-03-05T10:35:06.5094121+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Logging level: Information
+2025-03-05T10:35:06.5094266+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION CreateBuilderAsync entry time: 10:35:06.249
+2025-03-05T10:35:06.5140054+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION PID: 11140
+2025-03-05T10:35:06.5144156+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime information: win-x64 - .NET 8.0.13
+2025-03-05T10:35:06.5144498+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Runtime location: C:\Program Files\dotnet\shared\Microsoft.NETCore.App\8.0.13\System.Private.CoreLib.dll
+2025-03-05T10:35:06.5144681+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION IsDynamicCodeSupported: True
+2025-03-05T10:35:06.5144730+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Test module: C:\Users\Пользователь\source\repos\43P_Goncharova_UP\TestsForLibraryForCalculatingAmountOfMaterial\bin\Debug\net8.0\TestsForLibraryForCalculatingAmountOfMaterial.dll
+2025-03-05T10:35:06.5153127+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION Command line arguments: '--server --diagnostic --diagnostic-verbosity Information --diagnostic-output-directory C:\Users\Пользователь\source\repos\43P_Goncharova_UP\TestsForLibraryForCalculatingAmountOfMaterial\bin\Debug\net8.0\Log --results-directory C:\Users\Пользователь\source\repos\43P_Goncharova_UP\TestResults --client-port 51161'
+2025-03-05T10:35:06.5190378+00:00 Microsoft.Testing.Platform.Builder.TestApplication INFORMATION TESTINGPLATFORM_DEFAULT_HANG_TIMEOUT: ''
+2025-03-05T10:35:06.7467958+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting RegisterEnvironmentVariablesConfigurationSource: 'True'
+2025-03-05T10:35:06.7573662+00:00 Microsoft.Testing.Platform.Configurations.JsonConfigurationSource+JsonConfigurationProvider INFORMATION Config file 'C:\Users\Пользователь\source\repos\43P_Goncharova_UP\TestsForLibraryForCalculatingAmountOfMaterial\bin\Debug\net8.0\TestsForLibraryForCalculatingAmountOfMaterial.testconfig.json' not found.
+2025-03-05T10:35:06.7609231+00:00 Microsoft.Testing.Platform.Hosts.TestHostBuilder INFORMATION Setting PlatformExitProcessOnUnhandledException: 'False', config file: False environment variable:  VSTest mode: False
+2025-03-05T10:35:07.4400555+00:00 Microsoft.Testing.Platform.Requests.TestHostTestFrameworkInvoker INFORMATION Test framework UID: 'MSTestExtension' Version: '3.6.4' DisplayName: 'MSTest' Description: 'MSTest Framework for Microsoft Testing Platform'
+2025-03-05T10:35:07.7982674+00:00 Microsoft.Testing.Extensions.VSTestBridge.ObjectModel.MessageLoggerAdapter INFORMATION Включена параллелизация тестов для C:\Users\Пользователь\source\repos\43P_Goncharova_UP\TestsForLibraryForCalculatingAmountOfMaterial\bin\Debug\net8.0\TestsForLibraryForCalculatingAmountOfMaterial.dll (рабочие роли: 2, область: MethodLevel)
