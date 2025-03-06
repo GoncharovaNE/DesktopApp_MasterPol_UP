@@ -110,7 +110,7 @@ namespace TestsForLibraryForCalculatingAmountOfMaterial
         [TestMethod]
         public void Test_CalculatingAmountOfMaterial_DivideByZeroException_CountProductZeroValue()
         {
-            Assert.ThrowsException<DivideByZeroException>(() =>
+            Assert.ThrowsException<ArgumentException>(() =>
             MethodForCalculatingAmountOfMaterial.CalculatingAmountOfMaterial(1, 1, 0, 3.5, 2.5));
         }
 

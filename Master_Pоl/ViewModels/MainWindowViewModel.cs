@@ -9,6 +9,7 @@ namespace Master_Pоl.ViewModels
     public class MainWindowViewModel : ViewModelBase
     {
         public static MainWindowViewModel Instance;
+
         public static PostgresContext myConnectian = new PostgresContext();
 
         public MainWindowViewModel()
