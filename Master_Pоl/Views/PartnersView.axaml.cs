@@ -18,7 +18,7 @@ public partial class PartnersView : UserControl
     {
         if (DataContext is PartnersVM vm && e.AddedItems.Count > 0 && e.AddedItems[0] is Partner partner)
         {
-            vm.toPageEdit(partner.IdPartner);
+            vm.ToPageEdit(partner.IdPartner);
         }
     }
 }

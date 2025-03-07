@@ -34,7 +34,7 @@ namespace Master_Pоl.ViewModels
                 .Include(x => x.PartnersProducts).ThenInclude(x => x.ProductNavigation)
                 .ToList();
 
-            EditPartnerCommand = ReactiveCommand.Create<int>(toPageEdit);
+            EditPartnerCommand = ReactiveCommand.Create<int>(ToPageEdit);
         }
 
         /// <summary>
@@ -61,7 +61,7 @@ namespace Master_Pоl.ViewModels
         /// Метод для перехода на страницу редактирования партнёра.
         /// </summary>
         /// <param name="id">Идентификатор партнёра.</param>
-        public void toPageEdit(int id)
+        public void ToPageEdit(int id)
         {
             MainWindowViewModel.Instance.PageContent = new AddEditView(id);
         }
@@ -69,7 +69,7 @@ namespace Master_Pоl.ViewModels
         /// <summary>
         /// Метод для перехода на страницу добавления нового партнёра.
         /// </summary>
-        public void toPageAdd()
+        public void ToPageAdd()
         {
             MainWindowViewModel.Instance.PageContent = new AddEditView();
         }
@@ -78,7 +78,7 @@ namespace Master_Pоl.ViewModels
         /// Метод для перехода на страницу просмотра истории реализации продукции партнёром.
         /// </summary>
         /// <param name="id">Идентификатор партнёра.</param>
-        public void toPagePartnerProductView(int id)
+        public void ToPagePartnerProductView(int id)
         {
             MainWindowViewModel.Instance.PageContent = new PartnerProductView(id);
         }

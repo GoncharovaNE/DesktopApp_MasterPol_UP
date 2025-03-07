@@ -9,3 +9,14 @@ C:\Users\Пользователь\source\repos\43P_Goncharova_UP\LibraryForCalcu
 C:\Users\Пользователь\source\repos\43P_Goncharova_UP\LibraryForCalculatingAmountOfMaterial\obj\Debug\net8.0\refint\LibraryForCalculatingAmountOfMaterial.dll
 C:\Users\Пользователь\source\repos\43P_Goncharova_UP\LibraryForCalculatingAmountOfMaterial\obj\Debug\net8.0\LibraryForCalculatingAmountOfMaterial.pdb
 C:\Users\Пользователь\source\repos\43P_Goncharova_UP\LibraryForCalculatingAmountOfMaterial\obj\Debug\net8.0\ref\LibraryForCalculatingAmountOfMaterial.dll
+C:\Users\ГончароваНЕ\source\repos\desktopapp_masterpol_up\LibraryForCalculatingAmountOfMaterial\bin\Debug\net8.0\LibraryForCalculatingAmountOfMaterial.deps.json
+C:\Users\ГончароваНЕ\source\repos\desktopapp_masterpol_up\LibraryForCalculatingAmountOfMaterial\bin\Debug\net8.0\LibraryForCalculatingAmountOfMaterial.dll
+C:\Users\ГончароваНЕ\source\repos\desktopapp_masterpol_up\LibraryForCalculatingAmountOfMaterial\bin\Debug\net8.0\LibraryForCalculatingAmountOfMaterial.pdb
+C:\Users\ГончароваНЕ\source\repos\desktopapp_masterpol_up\LibraryForCalculatingAmountOfMaterial\obj\Debug\net8.0\LibraryForCalculatingAmountOfMaterial.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ГончароваНЕ\source\repos\desktopapp_masterpol_up\LibraryForCalculatingAmountOfMaterial\obj\Debug\net8.0\LibraryForCalculatingAmountOfMaterial.AssemblyInfoInputs.cache
+C:\Users\ГончароваНЕ\source\repos\desktopapp_masterpol_up\LibraryForCalculatingAmountOfMaterial\obj\Debug\net8.0\LibraryForCalculatingAmountOfMaterial.AssemblyInfo.cs
+C:\Users\ГончароваНЕ\source\repos\desktopapp_masterpol_up\LibraryForCalculatingAmountOfMaterial\obj\Debug\net8.0\LibraryForCalculatingAmountOfMaterial.csproj.CoreCompileInputs.cache
+C:\Users\ГончароваНЕ\source\repos\desktopapp_masterpol_up\LibraryForCalculatingAmountOfMaterial\obj\Debug\net8.0\LibraryForCalculatingAmountOfMaterial.dll
+C:\Users\ГончароваНЕ\source\repos\desktopapp_masterpol_up\LibraryForCalculatingAmountOfMaterial\obj\Debug\net8.0\refint\LibraryForCalculatingAmountOfMaterial.dll
+C:\Users\ГончароваНЕ\source\repos\desktopapp_masterpol_up\LibraryForCalculatingAmountOfMaterial\obj\Debug\net8.0\LibraryForCalculatingAmountOfMaterial.pdb
+C:\Users\ГончароваНЕ\source\repos\desktopapp_masterpol_up\LibraryForCalculatingAmountOfMaterial\obj\Debug\net8.0\ref\LibraryForCalculatingAmountOfMaterial.dll

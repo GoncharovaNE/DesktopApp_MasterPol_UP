@@ -126,7 +126,7 @@ namespace Master_Pоl.ViewModels
         /// <summary>
         /// Метод для возврата к представлению списка партнёров.
         /// </summary>
-        public void toBackPartnersView()
+        public void ToBackPartnersView()
         {
             MainWindowViewModel.Instance.PageContent = new PartnersView();
         }

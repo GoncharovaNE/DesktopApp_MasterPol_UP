@@ -3899,23 +3899,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\Пользователь\\.nuget\\packages\\": {},
+    "C:\\Users\\ГончароваНЕ\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Пользователь\\source\\repos\\43P_Goncharova_UP\\Master_Pоl\\Master_Pоl.csproj",
+      "projectUniqueName": "C:\\Users\\ГончароваНЕ\\source\\repos\\desktopapp_masterpol_up\\Master_Pоl\\Master_Pоl.csproj",
       "projectName": "Master_Pоl",
-      "projectPath": "C:\\Users\\Пользователь\\source\\repos\\43P_Goncharova_UP\\Master_Pоl\\Master_Pоl.csproj",
-      "packagesPath": "C:\\Users\\Пользователь\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Пользователь\\source\\repos\\43P_Goncharova_UP\\Master_Pоl\\obj\\",
+      "projectPath": "C:\\Users\\ГончароваНЕ\\source\\repos\\desktopapp_masterpol_up\\Master_Pоl\\Master_Pоl.csproj",
+      "packagesPath": "C:\\Users\\ГончароваНЕ\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\ГончароваНЕ\\source\\repos\\desktopapp_masterpol_up\\Master_Pоl\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\Пользователь\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\ГончароваНЕ\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],

@@ -14,7 +14,7 @@
 				<TextBlock Margin="10" Text="{Binding HeadPage}"></TextBlock>
 			</StackPanel>
 			<StackPanel Orientation="Horizontal">
-				<Button Classes="MyBT" Margin="10" Content="Назад" Command="{Binding toBackPartnersView}"/>
+				<Button Classes="MyBT" Margin="10" Content="Назад" Command="{Binding ToBackPartnersView}"/>
 				<Button Classes="MyBT" Margin="10" Content="{Binding NameBT}" Command="{Binding Save}"/>
 			</StackPanel>			
 		</StackPanel>

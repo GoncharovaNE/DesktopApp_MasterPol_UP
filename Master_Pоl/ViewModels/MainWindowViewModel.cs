@@ -10,7 +10,8 @@ namespace Master_Pоl.ViewModels
     {
         public static MainWindowViewModel Instance;
 
-        public static PostgresContext myConnectian = new PostgresContext();
+        public static _43pGoncharovaUpContext myConnectian = new _43pGoncharovaUpContext();
+        //public static PostgresContext myConnectian = new PostgresContext();
 
         public MainWindowViewModel()
         {

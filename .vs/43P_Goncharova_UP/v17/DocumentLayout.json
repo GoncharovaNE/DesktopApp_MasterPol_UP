@@ -1,7 +1,32 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\\u041F\u043E\u043B\u044C\u0437\u043E\u0432\u0430\u0442\u0435\u043B\u044C\\source\\repos\\43P_Goncharova_UP\\",
-  "Documents": [],
+  "WorkspaceRootPath": "C:\\Users\\\u0413\u043E\u043D\u0447\u0430\u0440\u043E\u0432\u0430\u041D\u0415\\source\\repos\\DesktopApp_MasterPol_UP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1300D7-FA4A-452B-B591-B1A4C5F4051C}|Master_P\u043El\\Master_P\u043El.csproj|c:\\users\\\u0433\u043E\u043D\u0447\u0430\u0440\u043E\u0432\u0430\u043D\u0435\\source\\repos\\desktopapp_masterpol_up\\master_p\u043El\\viewmodels\\partnerproductvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1300D7-FA4A-452B-B591-B1A4C5F4051C}|Master_P\u043El\\Master_P\u043El.csproj|solutionrelative:master_p\u043El\\viewmodels\\partnerproductvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1300D7-FA4A-452B-B591-B1A4C5F4051C}|Master_P\u043El\\Master_P\u043El.csproj|c:\\users\\\u0433\u043E\u043D\u0447\u0430\u0440\u043E\u0432\u0430\u043D\u0435\\source\\repos\\desktopapp_masterpol_up\\master_p\u043El\\viewmodels\\partnersvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1300D7-FA4A-452B-B591-B1A4C5F4051C}|Master_P\u043El\\Master_P\u043El.csproj|solutionrelative:master_p\u043El\\viewmodels\\partnersvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A623B7E3-37A4-4F7D-AE8D-A20D55AC504F}|TestsForLibraryForCalculatingAmountOfMaterial\\TestsForLibraryForCalculatingAmountOfMaterial.csproj|c:\\users\\\u0433\u043E\u043D\u0447\u0430\u0440\u043E\u0432\u0430\u043D\u0435\\source\\repos\\desktopapp_masterpol_up\\testsforlibraryforcalculatingamountofmaterial\\testssimplehard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A623B7E3-37A4-4F7D-AE8D-A20D55AC504F}|TestsForLibraryForCalculatingAmountOfMaterial\\TestsForLibraryForCalculatingAmountOfMaterial.csproj|solutionrelative:testsforlibraryforcalculatingamountofmaterial\\testssimplehard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C8CDF62-EFE2-4AAC-88B7-B9303787A298}|LibraryForCalculatingAmountOfMaterial\\LibraryForCalculatingAmountOfMaterial.csproj|c:\\users\\\u0433\u043E\u043D\u0447\u0430\u0440\u043E\u0432\u0430\u043D\u0435\\source\\repos\\desktopapp_masterpol_up\\libraryforcalculatingamountofmaterial\\methodforcalculatingamountofmaterial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C8CDF62-EFE2-4AAC-88B7-B9303787A298}|LibraryForCalculatingAmountOfMaterial\\LibraryForCalculatingAmountOfMaterial.csproj|solutionrelative:libraryforcalculatingamountofmaterial\\methodforcalculatingamountofmaterial.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1300D7-FA4A-452B-B591-B1A4C5F4051C}|Master_P\u043El\\Master_P\u043El.csproj|c:\\users\\\u0433\u043E\u043D\u0447\u0430\u0440\u043E\u0432\u0430\u043D\u0435\\source\\repos\\desktopapp_masterpol_up\\master_p\u043El\\viewmodels\\addeditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1300D7-FA4A-452B-B591-B1A4C5F4051C}|Master_P\u043El\\Master_P\u043El.csproj|solutionrelative:master_p\u043El\\viewmodels\\addeditvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1D1300D7-FA4A-452B-B591-B1A4C5F4051C}|Master_P\u043El\\Master_P\u043El.csproj|c:\\users\\\u0433\u043E\u043D\u0447\u0430\u0440\u043E\u0432\u0430\u043D\u0435\\source\\repos\\desktopapp_masterpol_up\\master_p\u043El\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1D1300D7-FA4A-452B-B591-B1A4C5F4051C}|Master_P\u043El\\Master_P\u043El.csproj|solutionrelative:master_p\u043El\\viewmodels\\mainwindowviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,8 +34,35 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 10,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TestsSimpleHard.cs",
+              "DocumentMoniker": "C:\\Users\\\u0413\u043E\u043D\u0447\u0430\u0440\u043E\u0432\u0430\u041D\u0415\\source\\repos\\DesktopApp_MasterPol_UP\\TestsForLibraryForCalculatingAmountOfMaterial\\TestsSimpleHard.cs",
+              "RelativeDocumentMoniker": "TestsForLibraryForCalculatingAmountOfMaterial\\TestsSimpleHard.cs",
+              "ToolTip": "C:\\Users\\\u0413\u043E\u043D\u0447\u0430\u0440\u043E\u0432\u0430\u041D\u0415\\source\\repos\\DesktopApp_MasterPol_UP\\TestsForLibraryForCalculatingAmountOfMaterial\\TestsSimpleHard.cs",
+              "RelativeToolTip": "TestsForLibraryForCalculatingAmountOfMaterial\\TestsSimpleHard.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAA3wG8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T07:40:15.404Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MethodForCalculatingAmountOfMaterial.cs",
+              "DocumentMoniker": "C:\\Users\\\u0413\u043E\u043D\u0447\u0430\u0440\u043E\u0432\u0430\u041D\u0415\\source\\repos\\DesktopApp_MasterPol_UP\\LibraryForCalculatingAmountOfMaterial\\MethodForCalculatingAmountOfMaterial.cs",
+              "RelativeDocumentMoniker": "LibraryForCalculatingAmountOfMaterial\\MethodForCalculatingAmountOfMaterial.cs",
+              "ToolTip": "C:\\Users\\\u0413\u043E\u043D\u0447\u0430\u0440\u043E\u0432\u0430\u041D\u0415\\source\\repos\\DesktopApp_MasterPol_UP\\LibraryForCalculatingAmountOfMaterial\\MethodForCalculatingAmountOfMaterial.cs",
+              "RelativeToolTip": "LibraryForCalculatingAmountOfMaterial\\MethodForCalculatingAmountOfMaterial.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T07:40:20.206Z",
+              "IsPinned": true
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
@@ -30,6 +82,56 @@
             {
               "$type": "Bookmark",
               "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindowViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u0413\u043E\u043D\u0447\u0430\u0440\u043E\u0432\u0430\u041D\u0415\\source\\repos\\DesktopApp_MasterPol_UP\\Master_P\u043El\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeDocumentMoniker": "Master_P\u043El\\ViewModels\\MainWindowViewModel.cs",
+              "ToolTip": "C:\\Users\\\u0413\u043E\u043D\u0447\u0430\u0440\u043E\u0432\u0430\u041D\u0415\\source\\repos\\DesktopApp_MasterPol_UP\\Master_P\u043El\\ViewModels\\MainWindowViewModel.cs",
+              "RelativeToolTip": "Master_P\u043El\\ViewModels\\MainWindowViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T07:45:43.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PartnersVM.cs",
+              "DocumentMoniker": "C:\\Users\\\u0413\u043E\u043D\u0447\u0430\u0440\u043E\u0432\u0430\u041D\u0415\\source\\repos\\DesktopApp_MasterPol_UP\\Master_P\u043El\\ViewModels\\PartnersVM.cs",
+              "RelativeDocumentMoniker": "Master_P\u043El\\ViewModels\\PartnersVM.cs",
+              "ToolTip": "C:\\Users\\\u0413\u043E\u043D\u0447\u0430\u0440\u043E\u0432\u0430\u041D\u0415\\source\\repos\\DesktopApp_MasterPol_UP\\Master_P\u043El\\ViewModels\\PartnersVM.cs",
+              "RelativeToolTip": "Master_P\u043El\\ViewModels\\PartnersVM.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAAcwE8AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T07:40:27.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AddEditVM.cs",
+              "DocumentMoniker": "C:\\Users\\\u0413\u043E\u043D\u0447\u0430\u0440\u043E\u0432\u0430\u041D\u0415\\source\\repos\\DesktopApp_MasterPol_UP\\Master_P\u043El\\ViewModels\\AddEditVM.cs",
+              "RelativeDocumentMoniker": "Master_P\u043El\\ViewModels\\AddEditVM.cs",
+              "ToolTip": "C:\\Users\\\u0413\u043E\u043D\u0447\u0430\u0440\u043E\u0432\u0430\u041D\u0415\\source\\repos\\DesktopApp_MasterPol_UP\\Master_P\u043El\\ViewModels\\AddEditVM.cs",
+              "RelativeToolTip": "Master_P\u043El\\ViewModels\\AddEditVM.cs",
+              "ViewState": "AgIAAKgAAAAAAAAAAAAqwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T07:50:31.957Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PartnerProductVM.cs",
+              "DocumentMoniker": "C:\\Users\\\u0413\u043E\u043D\u0447\u0430\u0440\u043E\u0432\u0430\u041D\u0415\\source\\repos\\DesktopApp_MasterPol_UP\\Master_P\u043El\\ViewModels\\PartnerProductVM.cs",
+              "RelativeDocumentMoniker": "Master_P\u043El\\ViewModels\\PartnerProductVM.cs",
+              "ToolTip": "C:\\Users\\\u0413\u043E\u043D\u0447\u0430\u0440\u043E\u0432\u0430\u041D\u0415\\source\\repos\\DesktopApp_MasterPol_UP\\Master_P\u043El\\ViewModels\\PartnerProductVM.cs",
+              "RelativeToolTip": "Master_P\u043El\\ViewModels\\PartnerProductVM.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAADwvycAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-07T07:40:29.488Z",
+              "EditorCaption": ""
             }
           ]
         },

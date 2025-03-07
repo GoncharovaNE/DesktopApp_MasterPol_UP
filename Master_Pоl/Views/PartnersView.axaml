@@ -13,7 +13,7 @@
 				<Image Margin="10" Height="30" Source="/Assets/Мастер пол.png"></Image>
 				<TextBlock Margin="10" Text="Главная страница | Список партнёров"></TextBlock>
 			</StackPanel>
-			<Button Classes="MyBT" Margin="10" Content="Добавить" Command="{Binding toPageAdd}"/>
+			<Button Classes="MyBT" Margin="10" Content="Добавить" Command="{Binding ToPageAdd}"/>
 		</StackPanel>
 		
 		<ScrollViewer Grid.Row="1">
@@ -40,7 +40,7 @@
 										<TextBlock Margin="5" Text="{Binding PhonePartner}"></TextBlock>
 										<TextBlock Margin="5" Text="{Binding RatingPartner}"></TextBlock>
 										<Button Classes="MyBT" Margin="5" Content="История реализации продукции" 
-												Command="{Binding $parent[UserControl].((vm:PartnersVM)DataContext).toPagePartnerProductView}"
+												Command="{Binding $parent[UserControl].((vm:PartnersVM)DataContext).ToPagePartnerProductView}"
 												CommandParameter="{Binding IdPartner}"/>
 									</StackPanel>
 								</Grid>

@@ -13,7 +13,7 @@
 				<Image Margin="10" Height="30" Source="/Assets/Мастер пол.png"></Image>
 				<TextBlock Margin="10" Text="{Binding HeadPage}"></TextBlock>
 			</StackPanel>
-				<Button Classes="MyBT" Margin="10" Content="Назад" Command="{Binding toBackPartnersView}"/>
+				<Button Classes="MyBT" Margin="10" Content="Назад" Command="{Binding ToBackPartnersView}"/>
 		</StackPanel>
 
 		<ScrollViewer Grid.Row="1">

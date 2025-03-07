@@ -2554,23 +2554,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\Пользователь\\.nuget\\packages\\": {},
+    "C:\\Users\\ГончароваНЕ\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Пользователь\\source\\repos\\43P_Goncharova_UP\\TestsForLibraryForCalculatingAmountOfMaterial\\TestsForLibraryForCalculatingAmountOfMaterial.csproj",
+      "projectUniqueName": "C:\\Users\\ГончароваНЕ\\source\\repos\\desktopapp_masterpol_up\\TestsForLibraryForCalculatingAmountOfMaterial\\TestsForLibraryForCalculatingAmountOfMaterial.csproj",
       "projectName": "TestsForLibraryForCalculatingAmountOfMaterial",
-      "projectPath": "C:\\Users\\Пользователь\\source\\repos\\43P_Goncharova_UP\\TestsForLibraryForCalculatingAmountOfMaterial\\TestsForLibraryForCalculatingAmountOfMaterial.csproj",
-      "packagesPath": "C:\\Users\\Пользователь\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Пользователь\\source\\repos\\43P_Goncharova_UP\\TestsForLibraryForCalculatingAmountOfMaterial\\obj\\",
+      "projectPath": "C:\\Users\\ГончароваНЕ\\source\\repos\\desktopapp_masterpol_up\\TestsForLibraryForCalculatingAmountOfMaterial\\TestsForLibraryForCalculatingAmountOfMaterial.csproj",
+      "packagesPath": "C:\\Users\\ГончароваНЕ\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\ГончароваНЕ\\source\\repos\\DesktopApp_MasterPol_UP\\TestsForLibraryForCalculatingAmountOfMaterial\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\Пользователь\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\ГончароваНЕ\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -2585,8 +2585,8 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\Пользователь\\source\\repos\\43P_Goncharova_UP\\LibraryForCalculatingAmountOfMaterial\\LibraryForCalculatingAmountOfMaterial.csproj": {
-              "projectPath": "C:\\Users\\Пользователь\\source\\repos\\43P_Goncharova_UP\\LibraryForCalculatingAmountOfMaterial\\LibraryForCalculatingAmountOfMaterial.csproj"
+            "C:\\Users\\ГончароваНЕ\\source\\repos\\desktopapp_masterpol_up\\LibraryForCalculatingAmountOfMaterial\\LibraryForCalculatingAmountOfMaterial.csproj": {
+              "projectPath": "C:\\Users\\ГончароваНЕ\\source\\repos\\desktopapp_masterpol_up\\LibraryForCalculatingAmountOfMaterial\\LibraryForCalculatingAmountOfMaterial.csproj"
             }
           }
         }
