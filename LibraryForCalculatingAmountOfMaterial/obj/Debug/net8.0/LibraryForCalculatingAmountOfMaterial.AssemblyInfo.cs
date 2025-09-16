@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LibraryForCalculatingAmountOfMaterial")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5f2f974c6b2cbc0325b645c4775f6c698d812af2")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9b35d4ce616ef087c067961958e698a1e9815d2c")]
 [assembly: System.Reflection.AssemblyProductAttribute("LibraryForCalculatingAmountOfMaterial")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LibraryForCalculatingAmountOfMaterial")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -3899,23 +3899,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\ГончароваНЕ\\.nuget\\packages\\": {},
+    "C:\\Users\\Пользователь\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\ГончароваНЕ\\source\\repos\\desktopapp_masterpol_up\\Master_Pоl\\Master_Pоl.csproj",
+      "projectUniqueName": "C:\\Users\\Пользователь\\Desktop\\проекты\\DesktopApp_MasterPol_UP\\Master_Pоl\\Master_Pоl.csproj",
       "projectName": "Master_Pоl",
-      "projectPath": "C:\\Users\\ГончароваНЕ\\source\\repos\\desktopapp_masterpol_up\\Master_Pоl\\Master_Pоl.csproj",
-      "packagesPath": "C:\\Users\\ГончароваНЕ\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\ГончароваНЕ\\source\\repos\\desktopapp_masterpol_up\\Master_Pоl\\obj\\",
+      "projectPath": "C:\\Users\\Пользователь\\Desktop\\проекты\\DesktopApp_MasterPol_UP\\Master_Pоl\\Master_Pоl.csproj",
+      "packagesPath": "C:\\Users\\Пользователь\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Пользователь\\Desktop\\проекты\\DesktopApp_MasterPol_UP\\Master_Pоl\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\ГончароваНЕ\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\Пользователь\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -3924,6 +3924,7 @@
       ],
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
@@ -3942,7 +3943,7 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "9.0.200"
+      "SdkAnalysisLevel": "9.0.300"
     },
     "frameworks": {
       "net8.0": {
@@ -4003,7 +4004,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.200/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
