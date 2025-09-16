@@ -113,12 +113,13 @@
 ## Установка
 
 - **Откройте** один из браузеров: _Chrome_, _Opera_, _MicrosoftEdge_
-- **Перейдите** на сайт по ссылке: **https://gogs.ngknn.ru/GoncharovaNE33P/DesktopApp_MasterPol_UP.git**
+- **Перейдите** на сайт по ссылке: **[https://github.com/GoncharovaNE/DesktopApp_MasterPol_UP.git](https://github.com/GoncharovaNE/DesktopApp_MasterPol_UP.git)**
 
 - **Скачайте** архивный файл (ZIP):
-<p><img src="image-1.png" width="40%"></p>
+<p><img src="image-1.png" width="30%"></p>
 
 - **Разархивируйте** скаченный файл, найдя файл **Master_Pоl.exe** в папке **net8.0** в архиве **bin** (его тоже нужно будет разархивировать) по следующему пути: **43P_Goncharova_UP >  bin > Debug > net8.0**, запустите приложение нажав два раза на файл **Master_Pоl.exe**.
 
 ## Авторы
-- **Гончарова Надежда** - главный разработчик - [Профиль с другими проектами](http://gogs.ngknn.ru:/GoncharovaNE33P) 
+- **Гончарова Надежда** - главный разработчик - [Профиль с другими проектами](https://github.com/GoncharovaNE)
+
